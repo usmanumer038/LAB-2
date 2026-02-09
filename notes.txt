@@ -1,1 +1,2 @@
 Lab 2 Git practice
+Author: Rana Usman
